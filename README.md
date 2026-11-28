@@ -31,9 +31,9 @@ Through the VPN, a remote Windows laptop can securely connect to the home networ
 ## Network Architecture
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="diagrams/Network_Diagram_dark.drawio.png">
-  <source media="(prefers-color-scheme: light)" srcset="diagrams/Network_Diagram_light.drawio.png">
-  <img alt="Architecture Diagram" src="diagrams/Network_Diagram_light.drawio.png">
+  <source media="(prefers-color-scheme: dark)" srcset="diagrams/Network_diagram_dark.drawio.png">
+  <source media="(prefers-color-scheme: light)" srcset="diagrams/Network_diagram_light.drawio.png">
+  <img alt="Architecture Diagram" src="diagrams/Network_diagram_light.drawio.png">
 </picture>
 
 
