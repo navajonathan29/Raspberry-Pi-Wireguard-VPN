@@ -13,7 +13,22 @@ This project demonstrates hands-on experience with VPN deployment, network confi
 
 ## Table of Contents  
  - [Project Overview](#project-overview)
- - 
+ - [Objectives](#objectives)
+ - [Technologies Used](#technologies-used)
+ - [Network Architecture](#network-architecture)
+ - [Implementation](#implementation)
+     - 1. [Preparing Raspberry Pi OS](#1-preparing-raspberry-pi-os)
+       2. [Installing and Configuring PiVPN](#2-installing-and-configuring-pivpn)
+       3. [Generating and Configuring VPN Client Profiles](#3-generating-and-configuring-vpn-client-profiles)
+       4. [Configuring Router Port Forwarding](#4-configuring-router-port-forwarding)
+       5. [Establishing a Remote VPN Connection](#5-establishing-a-remote-vpn-connection)
+       6. [Configuring RustDesk for Remote Desktop Access](#6-configuring-rustdesk-for-remote-desktop-access)
+ - [Testing and Validation](#testing-and-validation)
+ - [Project Outcome](#project-outcome)
+ - [Security Considerations](#security-considerations)
+ - [Security Limitations](#security-limitations)
+ - [Future Improvements](#future-improvements)
+      
 ## Objectives
 
 - Deploy a self-hosted VPN server using a Raspberry Pi 5.
