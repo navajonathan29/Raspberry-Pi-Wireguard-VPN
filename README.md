@@ -215,10 +215,10 @@ RustDesk provides remote desktop functionality, allowing me to interact with the
 2. On the Windows desktop, go to security settings and enable password authentication on the client device and set your desired password.  
   <img width="916" height="562" alt="image" src="https://github.com/user-attachments/assets/bc388bc4-0b98-4cc6-a5b4-0ba2e30d7f2c" />
   
-4. On the remote Laptop, enter the Windows Desktop's private network IP address in RustDesk.    
+3. On the remote Laptop, enter the Windows Desktop's private network IP address in RustDesk.    
   <img width="472" height="247" alt="image" src="https://github.com/user-attachments/assets/7dc8dc98-5171-4a24-9a22-d1cd4099c9f0" />
   
-5. Initiate the remote connection and verify that the desktop is accessible.  
+4. Initiate the remote connection and verify that the desktop is accessible.  
   
 #### 6.2 Testing Remote Desktop Access  
 After connecting the remote laptop to the VPN, I initiated a RustDesk session using the Windows desktop's private IP address.   
@@ -235,12 +235,8 @@ The following tests were performed to validate the VPN deployment and remote acc
  | VPN connection from an external network | Verify that the VPN can be accessed outside the home network | Successful |
  | VPN connectivity test | Verify communication between the remote client and VPN server | Successful |
  | Remote desktop access | Verify remote access to the Windows desktop through the VPN | Successful |  
-
-- Verified successful WireGuard connectivity.
-- Verified remote access to the home network.
-- Successfully accessed the Windows desktop through RustDesk.
-
-Additional firewall and security validation will be documented as the project progresses.
+  
+Additional security validation, including firewall review and access-control testing, is planned as a future improvement.
 
 ## Security Considerations
 
